@@ -104,5 +104,6 @@ python -m src.main
 ---
 
 ## Author
-Anna Cherkashina
+
+Anna Cherkashina  
 BSc Data Science, Simon Fraser University
